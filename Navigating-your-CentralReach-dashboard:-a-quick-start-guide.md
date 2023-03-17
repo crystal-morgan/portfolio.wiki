@@ -2,7 +2,8 @@ CentralReach (CR) is the newest way we collect data for our clients. It serves a
 
 
 ## Top Navigation Bar
-![](https://github.com/crystal-morgan/tester/blob/main/testerimages/NvDB%20-%20nav%20bar.jpg)
+![](https://github.com/crystal-morgan/supportingfiles/blob/main/NavDBimages/NavDB%20-%20nav%20bar.jpg)
+
 
 * **Dashboard**
   * **Agenda** - Get a glimpse of your dashboard and quick-links for the current date you’re logged on.
@@ -31,7 +32,8 @@ View tasks assigned to you by the Revenue Cycle Management Team. You can also as
 Access learning trees, sessions, goals, courses and trainings, the library, and settings. 
 
 ## Widgets
-![](https://github.com/crystal-morgan/tester/blob/main/testerimages/NvDB%20-%20widgets.PNG)
+![](https://github.com/crystal-morgan/supportingfiles/blob/main/NavDBimages/NavDB%20-%20widgets.PNG)
+
 
 * **My Favorites**  
 Here, you can store clients to conveniently access their profiles. Click on the Contacts icon, search for the client, click on his or her name, and click the star next to his or her AVI to add him or her to your favorites. An outlined star indicates the client is not in your favorites. A filled star indicates the client is. 
