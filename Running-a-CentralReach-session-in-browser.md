@@ -113,7 +113,12 @@ You can hide blocks to widen other blocks on the screen. Use the arrow buttons t
 ## Ending Session
 Click **Graph All** above the timer.
 
-A checklist will pop up — categorized by targets with data collected, targets that can’t be graphed yet, and targets that can be graphed but have no data collected. If there are targets that can be graphed but have no data collected, you can manually check them off. 
+A checklist will pop up with 3 categories:
+* targets with data collected
+* targets that can’t be graphed yet
+* targets that can be graphed but have no data collected.
+
+If there are targets that can be graphed but have no data collected, you can manually check them off. 
 
 Click **Graph All and End Session**.
 
