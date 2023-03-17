@@ -115,12 +115,12 @@ Click **Graph All** above the timer.
 
 A checklist will pop up with 3 categories:
 * targets with data collected
-* targets that can’t be graphed yet
-* targets that can be graphed but have no data collected.
+* targets that can’t be graphed yet _(because there’s no data collected)_
+* targets that can be graphed but have no data collected _(behavioral data)_
 
-If there are targets that can be graphed but have no data collected, you can manually check them off. 
+Skill data cannot be graphed without data recorded, but behavioral data can. If there are targets you’ve collected data for but don’t want to graph, you can manually deselect them before graphing. 
 
-Click **Graph All and End Session**.
+To end session and submit all data, click **Graph All and End Session**.
 
 
 &nbsp;
